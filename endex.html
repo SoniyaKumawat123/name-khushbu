@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<!-- <a href="index.html">index</a> -->
+
+</head>
+<style>
+  .box6 {
+    background-size: cover;
+    width: 20pc;
+    height: 25pc;
+    border-radius: 2pc;
+    background-image: url(img/images\ buds.jpeg);
+    margin: 2pc;
+  }
+
+
+  .box7 {
+    background-size: cover;
+    width: 20pc;
+    height: 25pc;
+    border-radius: 2pc;
+    background-image: url(img/images\ wireless.jpeg);
+
+    margin: 2pc;
+  }
+
+  .box8 {
+    background-size: cover;
+    width: 20pc;
+    height: 25pc;
+    border-radius: 2pc;
+    border: 2px solid lack;
+    background-image: url(img/images\ hand\ earphone.jpeg);
+    margin: 2pc;
+  }
+
+  .box1 {
+    background-size: cover;
+    width: 20pc;
+    height: 25pc;
+    border-radius: 2pc;
+    background-image: url(img/Over-ear\ 1.png);
+    margin: 2pc;
+  }
+
+
+  .box2 {
+    background-size: cover;
+    width: 20pc;
+    height: 25pc;
+    border-radius: 2pc;
+    background-image: url(img/movie2.png);
+
+    margin: 2pc;
+  }
+
+  .box3 {
+    background-size: cover;
+    width: 20pc;
+    height: 25pc;
+    border-radius: 2pc;
+    border: 2px solid lack;
+    background-image: url(img/Green3.png);
+    margin: 2pc;
+  }
+
+  
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+    background:white;
+    color: white;
+}
+
+
+
+
+
+/* NAVBAR BACKGROUND */
+header {
+    width: 10%;
+
+    padding: 12px 40px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+}
+
+/* NAVBAR MAIN */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+.logo img {
+    width: 73px;
+    /* Yaha size change kar sakte ho */
+    height: auto;
+}
+
+/* MENU ITEMS */
+.nav-links {
+    display: flex;
+    gap: 35px;
+    margin-left: 40px;
+    /* Logo se door karne ke liye */
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    opacity: .9;
+}
+
+.nav-links a:hover {
+    opacity: 1;
+}
+
+/* RIGHT SIDE SECTION */
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.right-section input {
+    padding: 8px 15px;
+    width: 220px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background: #111;
+    color: white;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+    padding: 8px 22px;
+    border: 1px solid #ff6b00;
+    background: transparent;
+    color: #ff6b00;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.login-btn:hover {
+    background: #ff6b00;
+    color: white;
+}
+
+
+/* logo */
+.company-logo {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    background: white;
+    /* clean rounded box */
+    padding: 5px;
+    border-radius: 10px;
+    /* smooth edges */
+    object-fit: contain;
+}
+
+
+
+
+
+
+/* HERO SECTION */
+.hero {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* main heading hover */
+.all-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.main-heading:hover+.all-tags {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.tag {
+    padding: 12px 20px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    transform: scale(0);
+    opacity: 0;
+    animation: none;
+}
+
+.main-heading:hover+.all-tags .tag {
+    animation: pop .3s ease forwards;
+}
+
+/* POP ANIMATION */
+@keyframes pop {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    70% {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+/* tag colors */
+.purple {
+    background: #a200ff;
+}
+
+.yellow {
+    background: #ffcc00;
+    color: black;
+}
+
+.orange {
+    background: #ff5733;
+}
+
+.blue {
+    background: #4f46e5;
+}
+
+.blue2 {
+    background: #007bff;
+}
+
+.green {
+    background: #00b359;
+}
+
+.sky {
+    background: #45c4ff;
+}
+
+.red {
+    background: #ff4b5c;
+}
+
+/* button float animation */
+@keyframes floatLR {
+    0% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(12px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+
+    /* get stender */
+
+
+
+
+
+}
+
+.get-started {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #f27c65;
+    /* PW Skills wali orange-pink shade */
+    color: white;
+    padding: 12px 28px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.get-started:hover {
+    background: #e56a52;
+    /* hover color */
+    transform: translateY(-2px);
+}
+
+
+
+
+.get-started:hover {
+    animation: floatLR .6s ease-in-out infinite;
+}
+
+/* ================= SLIDER ================= */
+
+.student-slider-section {
+    padding: 60px 50px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* main slider box */
+.slider-container {
+    overflow: hidden;
+    position: relative;
+}
+
+/* moving track */
+.slider-track {
+    display: flex;
+    gap: 20px;
+    animation: scroll 25s linear infinite;
+}
+
+/* card styling */
+.student-card {
+    min-width: 280px;
+    background: linear-gradient(135deg, #3a3a3a, #1a1a1a);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    border-radius: 15px;
+    position: relative;
+    transition: .4s;
+}
+
+.student-card:hover {
+    transform: translateY(-8px);
+    border-color: white;
+}
+
+/* Profile Image */
+.profile {
+    width: 55px;
+    height: 55px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Company Logo */
+.company-logo {
+    width: 70px;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    opacity: .8;
+}
+
+/* Bottom Strip */
+.tag-strip {
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    padding: 10px;
+    text-align: center;
+    border-radius: 0 0 15px 15px;
+}
+
+.blue-strip {
+    background: #007bff;
+}
+
+.green-strip {
+    background: #00b359;
+}
+
+/* KEYFRAMES */
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- Reset and Basic Styles --- */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* --- Global Layout --- */
+        .modern-product-grid-section {
+            padding: 20px;
+            background-color: #f7f7f7; /* Section Background */
+        }
+
+        .modern-product-grid {
+            display: grid;
+            /* Desktop: 3 columns */
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* --- Card Styles --- */
+        .product-card-3 {
+            background-color: #fff;
+            border-radius: 12px;
+            overflow: hidden; 
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            position: relative; /* Context for absolute header */
+        }
+
+        /* --- Header Section (Badge and Rating) --- */
+        .card-header-3 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 15px;
+            position: absolute; 
+            width: 100%;
+            box-sizing: border-box; /* Include padding in width calculation */
+            z-index: 10;
+        }
+
+        .badge-3 {
+            font-size: 13px;
+            font-weight: 600;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+
+        .best-seller-3 {
+            background-color: #000;
+            color: #fff;
+        }
+
+        .rating-3 {
+            font-size: 14px;
+            font-weight: 700;
+            color: #333;
+            /* Background for better visibility over image */
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        /* --- Image Container and Backgrounds --- */
+        .image-container-3 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 0 20px 0; /* Extra top padding to give space to header */
+            min-height: 250px; 
+            position: relative;
+        }
+
+        /* Specific background colors matching the image */
+        .yellow-bg { background-color: #FFC107; } /* Astra */
+        .dark-bg { background-color: #1a1a1a; } /* Astra Neo (Slightly lighter than pure black for contrast) */
+        .light-bg { background-color: #EFEFEF; } /* Z40 */
+
+        .product-img-3 {
+            max-width: 80%;
+            height: auto;
+            display: block;
+            object-fit: contain;
+            /* Use a placeholder image path here */
+            /* filter: drop-shadow(0 4px 10px rgba(0,0,0,0.5)); */ 
+        }
+
+        /* --- Details Section --- */
+        .product-details-3 {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .product-name-3 {
+            font-size: 18px;
+            font-weight: 800;
+            margin: 0 0 5px;
+        }
+
+        .product-features-3 {
+            font-size: 13px;
+            color: #666;
+            margin: 0 0 15px;
+            min-height: 30px; /* To align prices if text wraps */
+        }
+
+        /* --- Color Options --- */
+        .color-options-3 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 15px;
+            gap: 8px;
+        }
+
+        .color-dot-3 {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: block;
+            cursor: pointer;
+            border: 1px solid #ccc;
+        }
+
+        /* Color definitions */
+        .color-dot-3.black { background-color: #000; }
+        .color-dot-3.yellow { background-color: #FFC107; }
+        .color-dot-3.brown { background-color: #8B4513; }
+        .color-dot-3.dark-red { background-color: #8B0000; }
+
+        .color-dot-3.active {
+            border: 2px solid #333; 
+            box-shadow: 0 0 0 1px #fff; 
+        }
+
+        .more-colors {
+            font-size: 13px;
+            color: #333;
+            font-weight: 600;
+        }
+
+        /* --- Pricing --- */
+        .product-price-3 {
+            padding-top: 10px;
+            border-top: 1px solid #eee;
+        }
+
+        .current-price-3 {
+            font-size: 18px;
+            font-weight: 900;
+            color: #000;
+            margin-right: 10px;
+        }
+
+        .original-price-3 {
+            font-size: 14px;
+            text-decoration: line-through;
+            color: #999;
+            font-weight: 500;
+        }
+
+        /* --- Mobile Responsiveness --- */
+        @media (max-width: 768px) {
+            .modern-product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .modern-product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* --- Navbar Container --- */
+        .custom-navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #fff;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            font-size: 14px;
+        }
+
+        /* --- Logo Section --- */
+        .navbar-logo-group {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.1;
+        }
+        
+        .navbar-logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: #000;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-small-text {
+            font-size: 10px;
+            font-weight: 600;
+            color: #333;
+        }
+        
+        .logo-tag {
+            font-size: 12px;
+            background-color: #1ed760; /* boAt-like green/blue */
+            color: #fff;
+            padding: 2px 5px;
+            border-radius: 4px;
+            margin-left: 5px;
+            white-space: nowrap; /* Prevent wrap */
+        }
+        
+        .logo-caption {
+            font-size: 12px;
+            color: #555;
+            margin-top: 2px;
+        }
+
+        /* --- Navigation Links --- */
+        .navbar-links {
+            display: flex;
+            gap: 25px;
+            margin-left: 50px;
+        }
+
+        .navbar-links a {
+            color: #333;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 5px 0;
+            transition: color 0.2s;
+        }
+
+        .navbar-links a:hover {
+            color: #000;
+        }
+
+        /* --- Search Bar and Icons --- */
+        .navbar-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .search-container {
+            position: relative;
+            width: 300px; /* Adjust width as needed */
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 10px 15px 10px 40px; /* Space for search icon */
+            border: none;
+            border-radius: 30px;
+            background-color: #f0f0f0;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .search-container i {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #888;
+        }
+
+        /* --- Utility Icons --- */
+        .utility-icons-group {
+            display: flex;
+            gap: 15px;
+            font-size: 20px;
+        }
+
+        .utility-icons-group a {
+            color: #000;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+
+        /* Optional: Mobile Menu Button Placeholder */
+        .menu-toggle {
+            display: none;
+        }
+
+        /* --- Mobile Responsiveness (Optional) --- */
+        @media (max-width: 992px) {
+            .navbar-links {
+                display: none; /* Hide main links on small screens */
+            }
+            .search-container {
+                width: 200px;
+            }
+            .menu-toggle {
+                display: block;
+                font-size: 24px;
+                cursor: pointer;
+            }
+        }
+        
+        @media (max-width: 768px) {
+             .navbar-logo-group {
+                align-items: flex-start;
+             }
+             .search-container {
+                width: 150px; /* Make search bar smaller on mobile */
+             }
+        }
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="">**🎧 boAt**</a>
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+
+
+
+<body>
+  <h1 style="font-family:sans-serif; color:black; margin-left: 19pc;">see what our sellers have to say
+  </h1>
+  <div style="width: 77pc;height: 40pc;display: flex; margin-left: 1.3pc;" class="sonu">
+    <div class="box6">
+      <button style="border-radius: 2pc 1pc .90pc 0 ;padding:.80pc; background-color:black;width:12pc;"><a
+          style="text-decoration: none;color:white;font-size:1.50pc"
+          href="https://www.google.com/imgres?q=earbuds&imgurl=https%3A%2F%2Fi.rtings.com%2Fassets%2Fpages%2FQnKwCNI6%2Fbest-true-wireless-earbuds-20240708-medium.jpg%3Fformat%3Dauto&imgrefurl=https%3A%2F%2Fwww.rtings.com%2Fheadphones%2Freviews%2Fbest%2Fby-type%2Ftruly-wireless-earbuds&docid=1NXH7IMH_n1vQM&tbnid=dtArlNjOaR_tlM&vet=12ahUKEwiP18XJxIyRAxU9SGwGHe7aOr4QM3oECFMQAA..i&w=1000&h=563&hcb=2&ved=2ahUKEwiP18XJxIyRAxU9SGwGHe7aOr4QM3oECFMQAA">🚀Bestseller</a></button>
+      <div class="both">
+        <div style="color: white;margin-left: 3pc;">HEAR FROM</div>
+        <span style="color: red;margin-left: 3pc;">Aman Gupta</span>
+        <h5 style="color: white;margin-left: 3pc;">co-founder & CDM OF</h5>
+        <H3 style="color: white;margin-left: 3pc;">boAt</H3>
+      </div>
+      <button
+        style="border-radius: 0pc 0pc 2pc 2pc ;padding:.80pc; background-color:rgb(255, 255, 77);width:20pc;margin-top:9.5pc;border:none; "><a
+          style="text-decoration: none;color:black;font-size:1.50pc"
+          href="https://www.istockphoto.com/photos/ear-buds">35 Hours Playback <span
+            style="background-color: white; color:black">⭐4.8</span></a></button>
+      <span style="padding: 1pc;font-size:1.50pc; color:black;">botAt Airdopes <p
+          style="padding: 1pc;font-size:1.50pc; margin-top:-1.90pc; color:black;">Alpha</p></span>
+      <span style="font-size: 2pc;color:black;">₹999</span><br>
+      <span style="text-decoration:line-through;font-size:1.50pc;color:gray;">₹3,490</span> <span
+        style="color: green; font-size:2pc;">71%off</span>
+    </div>
+    <div class="box7">
+      <button style="border-radius: 2pc 1pc .90pc 0 ;padding:.80pc; background-color:black;width:12pc;"><a
+          style="text-decoration: none;color:white;font-size:1.pc"
+          href="https://www.google.com/imgres?q=earbuds&imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fs_ppAaSsR-I%2Fhq720.jpg%3Fsqp%3D-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD%26rs%3DAOn4CLAnGuxAeAojK3jrihLD_axKkL8M0g&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Ds_ppAaSsR-I&docid=MwHHsUl5TnLyuM&tbnid=FohHs_2uXgrznM&vet=12ahUKEwiP18XJxIyRAxU9SGwGHe7aOr4QM3oECC8QAA..i&w=686&h=386&hcb=2&ved=2ahUKEwiP18XJxIyRAxU9SGwGHe7aOr4QM3oECC8QAA">🚀New
+          Launch</a></button>
+      <div class="both">
+        <div style="color: white;margin-left: 3pc;">HEAR FROM</div>
+        <span style="color: red;margin-left: 3pc;">Natasha tuli,</span>
+        <h5 style="color: white;margin-left: 3pc;">Founder</h5>
+        <H3 style="color: white;margin-left: 3pc;">soulflower</H3>
+      </div>
+      <button
+        style="border-radius: 0pc 0pc 2pc 2pc ;padding:.80pc; background-color:rgb(255, 255, 77);width:20pc;margin-top:10.4pc;border:none; "><a
+          style="text-decoration: none;color:black;font-size:1.50pc"
+          href="https://www.amazon.in/ear-bard/s?k=ear+bard">12 Hours Playback <span
+            style="background-color: white; color:black;">⭐4.7</span></a></button>
+      <span style="padding: 1pc;font-size:1.50pc;color:black;">botAt Airdopes <p
+          style="padding: 1pc;font-size:1.50pc; margin-top:-1.90pc;color:black;">Alpha</p></span>
+      <span style="font-size: 2pc;color:black;">₹999</span><br>
+      <span style="text-decoration:line-through;font-size:1.50pc;color:gray;">₹3,490</span> <span
+        style="color: green; font-size:2pc;">71%off</span>
+
+    </div>
+    <div class="box8">
+      <button style="border-radius: 2pc 1pc .90pc 0 ;padding:.80pc; background-color:black;width:12pc;"><a
+          style="text-decoration: none;color:white;font-size:1pc"
+          href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfYLiprZki9nD64zf8qH-CFAyGOXcmwhYYOA&s"><span
+            style="background-color:green;border-radius: 1pc;">%</span>%EXTRA ₹300 OFF</a></button>
+      <div class="both">
+        <div style="color: white;margin-left: 3pc;">HEAR FROM</div>
+        <span style="color: red;margin-left: 3pc;">Mohit yadav,</span>
+        <h5 style="color: white;margin-left: 3pc;">co-founder</h5>
+        <H3 style="color: white;margin-left: 3pc;">Minimalist</H3>
+      </div>
+      <button
+        style="border-radius: 0pc 0pc 2pc 2pc ;padding:.80pc; background-color:rgb(255, 255, 77);width:20pc;margin-top:10.4pc;border:none; "><a
+          style="text-decoration: none;color:black;font-size:1.50pc"
+          href="https://www.google.com/imgres?q=nature%20girl%20images&imgurl=https%3A%2F%2Fimg.freepik.com%2Ffree-photo%2Fback-side-sitting-woman-with-long-hair-field_624325-788.jpg%3Fsemt%3Dais_hybrid%26w%3D740%26q%3D80&imgrefurl=https%3A%2F%2Fwww.freepik.com%2Fphotos%2Fgirl-nature&docid=K7md4S9Mj0wXWM&tbnid=wci0BlUe-5TaRM&vet=12ahUKEwiN35fEzYyRAxWGWXADHQGQED8QM3oECBYQAA..i&w=740&h=493&hcb=2&ved=2ahUKEwiN35fEzYyRAxWGWXADHQGQED8QM3oECBYQAA">80
+          Hours Playback <span style="background-color: white; color:black">⭐4.6</span></a></button>
+      <span style="padding: 1pc;font-size:1.50pc;color:black;">botAt Airdopes <p
+          style="padding: 1pc;font-size:1.50pc; margin-top:-1.90pc;color:black;">Alpha</p></span>
+      <span style="font-size: 2pc;color:black;">₹999</span><br>
+      <span style="text-decoration:line-through;font-size:1.50pc;color:gray;">₹3,490</span> 
+      <span style="color: green; font-size:2pc;">71%off</span>
+
+    </div>
+  </div>
+  <header>
+    <!-- <h1>kumawat</h1> -->
+  </header>
+
+
+
+<br><br><hr>
+
+
+  <!-- <h1 style="font-family:sans-serif; color:black; margin-left: 19pc;">see what our sellers have to say
+  </h1> -->
+  <div style="width: 77pc;height: 40pc;display: flex; margin-left: 1.3pc;" class="sonu">
+    <div class="box1">
+      <button style="border-radius: 2pc 1pc .90pc 0 ;padding:.80pc; background-color:black;width:12pc;"><a style="text-decoration: none;color:white;font-size:1pc"href="https://www.fingers.co.in/secure/api/uploads/categories/1738240535_Online-Store-Banner---Desktop-1.jpg">🚀New Launch</a></button>
+      <div class="both">
+        <div style="color: white;margin-left: 3pc;">HEAR FROM</div>
+        <span style="color: red;margin-left: 3pc;">Aman Gupta</span>
+        <h5 style="color: white;margin-left: 3pc;">co-founder & CDM OF</h5>
+        <H3 style="color: white;margin-left: 3pc;">boAt</H3>
+      </div>
+      <button style="border-radius: 0pc 0pc 2pc 2pc ;padding:.80pc; background-color:rgb(255, 255, 77);width:19.80pc;margin-top:10.3pc;border:none; "><a style="text-decoration: none;color:black;font-size:1.50pc" href="https://m.media-amazon.com/images/I/71TWuDLRqBL._AC_UL480_FMwebp_QL65_.jpg">BT Calling<span style="background-color: white; color:black">⭐5.0</span></a></button>
+      <span style="padding: 1pc;font-size:1.50pc;color:black;">boAt Lunar br <span style="margin: 1pc;"> Discovery</span> </span><br><br>
+      <span style="font-size: 2pc;color:black;">₹1,499</span><br>
+      <span style="text-decoration:line-through;font-size:1.50pc;color:gray;">₹8,499</span> <span style="color: green; font-size:2pc;">82%off</span>
+    </div>
+
+
+
+
+    <div class="box2">
+      <button style="border-radius: 2pc 1pc .90pc 0 ;padding:.80pc; background-color:black;width:12pc;"><a style="text-decoration: none;color:white;font-size:1.pc"href="https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo3NzU4ODgxNjc1NDc1NTU4OjE3NjQwNjE2NDI6c3BfYXRmX2Jyb3dzZTozMDA3MjAyMjU5NjEwMzI6OjA6Og&url=%2FGOBOULT-Formerly-Bluetooth-Headphones-Playtime%2Fdp%2FB0FNN8HNKZ%2Fref%3Dsr_1_2_sspa%3F_encoding%3DUTF8%26dib%3DeyJ2IjoiMSJ9.A8PYoymWulls9ARfJUGZTwDUliBXuMOFaiLZdJ0zeg8FdOsCUJloRxADQoLW58CFL8MjFG6UcwswAu5cOnQJevoaCj2HkJSGWS37VDKECcP21DHVvFbrMkrUoNHTovd3eB2ZdlCDVuxDSPexm7U3QK7khNG0ZF2axrrDdrQKoYHt4wnipEUI-g_GzXa0IvBHcQKIPpScDXYm-GsKT02KA0s2LNNqlM3JBJkSFgxQgVPzFDge8l_BwxQWuPW2sXsinjYsnXMtzHz6BZWEOh7MnQoMJ3Cke1zp2TsdEZk33H0.Qq-d_abHx6Jud-j0TBQBF2WGdZXxEF-N8Xbvw2-GRcM%26dib_tag%3Dse%26qid%3D1764061642%26refinements%3Dp_n_feature_browse-bin%253A27387677031%26s%3Delectronics%26sr%3D1-2-spons%26aref%3DAQJzGksA74%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGZfYnJvd3Nl%26psc%3D1&aref=AQJzGksA74&sp_cr=ZAZ">🚀Bestseller</a></button>
+      <div class="both">
+        <div style="color: white;margin-left: 3pc;">HEAR FROM</div>
+        <span style="color: red;margin-left: 3pc;">Natasha tuli,</span>
+        <h5 style="color: white;margin-left: 3pc;">Founder</h5>
+        <H3 style="color: white;margin-left: 3pc;">soulflower</H3>
+      </div>
+      <button style="border-radius: 0pc 0pc 2pc 2pc ;padding:.80pc; background-color:rgb(255, 255, 77);width:20pc;margin-top:10.4pc;border:none; "><a style="text-decoration: none;color:black;font-size:1.50pc"href="https://www.amazon.in/b/ref=vpr_b2c_page_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&ref_=cct_cg_12345_1a1&pf_rd_p=1dd8e085-27cc-4852-ba52-82f5a97b5b61&pf_rd_r=SGWNZNJ3445J74HWD8PY"> <span style="background-color: white; color:black">⭐4.8</span></a></button>
+      <span style="padding: 1pc;font-size:1.50pc;color:black;">botAt Airdopes <p style="padding: 1pc;font-size:1.50pc; margin-top:-1.90pc">Alpha</p></span>
+      <span style="font-size: 2pc;color:black;">₹1,299</span><br>
+      <span style="text-decoration:line-through;font-size:1.50pc;color:gray;">₹3990</span> <span style="color: green; font-size:2pc;">67%off</span>
+    </div>
+
+
+
+
+    <div class="box3">
+      <button style="border-radius: 2pc 1pc .90pc 0 ;padding:.80pc; background-color:black;width:12pc;"><a style="text-decoration: none;color:white;font-size:1pc"href="https://www.amazon.in/Nirvana-Battery-Bluetooth-Wireless-Earphones/dp/B0FP9DP8FH/ref=lp_1388921031_1_12?pf_rd_p=9e034799-55e2-4ab2-b0d0-eb42f95b2d05&pf_rd_r=SGWNZNJ3445J74HWD8PY&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D"><span style="background-color:green;border-radius: 1pc;"></span>%EXTRA ₹300 OFF</a></button>
+      <div class="both">
+        <div style="color: white;margin-left: 3pc;">HEAR FROM</div>
+        <span style="color: red;margin-left: 3pc;">Mohit yadav,</span>
+        <h5 style="color: white;margin-left: 3pc;">co-founder</h5>
+        <H3 style="color: white;margin-left: 3pc;">Minimalist</H3>
+      </div>
+      <button style="border-radius: 0pc 0pc 2pc 2pc ;padding:.80pc; background-color:rgb(255, 255, 77);width:20pc;margin-top:10.4pc;border:none; "><a style="text-decoration: none;color:black;font-size:1.50pc"href="https://www.amazon.in/Wireless-Earbuds-Playtime-Charging-Midnight/dp/B0G1MQ4RV9/ref=lp_1388921031_1_1?pf_rd_p=9e034799-55e2-4ab2-b0d0-eb42f95b2d05&pf_rd_r=SGWNZNJ3445J74HWD8PY&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D">30 Hours Playback <span style="background-color: white; color:black">⭐4.9</span></a></button>
+      <span style="padding: 1pc;font-size:1.50pc;color:black;">boAt Rockerz 460 <p style="padding: 1pc;font-size:1.50pc; margin-top:-1.90pc">Alpha</p></span>
+      <span style="font-size: 2pc;color:black;">₹1,299</span><br>
+      <span style="text-decoration:line-through;font-size:1.50pc;color:gray;">₹2,490</span> 
+      <span style="color: green; font-size:2pc;">48%off</span>
+
+    </div>
+  </div>
+  
+
+
+
+    <section class="student-slider-section">
+
+        <h2 class="section-title">Our Successful Learners</h2>
+
+        <div class="slider-container">
+            <div class="slider-track">
+
+                <!-- ONLY 4 CARDS (JS will auto duplicate) -->
+
+                <!-- Card 1 -->
+                <div class="student-card">
+                    <img src="img1.jpg" class="profile">
+                    <img src="logo1.png" class="company-logo">
+                    <h3>Vipin Vishal</h3>
+                    <p class="job-title">First Job</p>
+                    <p class="course-name">Full Stack Development with AI</p>
+                    <div class="tag-strip blue-strip">Software Development</div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="student-card">
+                    <img src="img2.jpg" class="profile">
+                    <img src="logo2.png" class="company-logo">
+                    <h3>Deepak Kumar</h3>
+                    <p class="job-title">First Job</p>
+                    <p class="course-name">Sales & Relationship Mgmt</p>
+                    <div class="tag-strip green-strip">Banking & Finance</div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="student-card">
+                    <img src="img3.jpg" class="profile">
+                    <img src="logo3.png" class="company-logo">
+                    <h3>Rahul Hazra</h3>
+                    <p class="job-title">First Job</p>
+                    <p class="course-name">Relationship Management</p>
+                    <div class="tag-strip green-strip">Banking & Finance</div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="student-card">
+                    <img src="img4.jpg" class="profile">
+                    <img src="logo4.png" class="company-logo">
+                    <h3>Khushboo Jha</h3>
+                    <p class="job-title">First Job</p>
+                    <p class="course-name">Relationship Management</p>
+                    <div class="tag-strip green-strip">Banking & Finance</div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<nav class="custom-navbar">
+
+        <a href="#" class="navbar-logo-group">
+            <span class="navbar-logo">
+                GODOULT
+                <span class="logo-tag">#</span
+                ><span class="logo-small-text">Bounded Audio</span>
+            </span>
+            <span class="logo-caption">Formally (BOULT)</span>
+        </a>
+
+        <div class="navbar-links">
+            <a href="#">Categories</a>
+            <a href="#">Support & Warranty</a>
+            <a href="#">Mustang Series</a>
+            <a href="#">Corporate Orders</a>
+            <a href="#">More</a>
+        </div>
+
+        <div class="navbar-right">
+            
+            <div class="search-container">
+                <i class="fas fa-search"></i>
+                <input type="text" class="search-input" placeholder="Search for True Wireless S">
+            </div>
+
+            <div class="utility-icons-group">
+                <a href="#"><i class="fas fa-user-slash"></i></a> 
+                <a href="#"><i class="fas fa-shopping-bag"></i></a> 
+            </div>
+
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+    <img src="https://goboult.co.in/cdn/shop/files/Artboard_1_80.jpg?v=1753447173&width=1920"width="1250 pc" alt="">
+
+<section class="modern-product-grid-section">
+        <div class="modern-product-grid">
+
+            <div class="product-card-3">
+                <div class="card-header-3">
+                    <span class="badge-3 best-seller-3">Best Seller</span>
+                    <span class="rating-3">4.7 ★</span>
+                </div>
+                <div class="image-container-3 yellow-bg">
+                    <img src="https://cdn.shopify.com/s/files/1/0548/8849/7221/files/Astra.jpg?v=1753274756" alt="Astra TWS" class="product-img-3">
+                </div>
+                
+                <div class="product-details-3">
+                    <h3 class="product-name-3">Astra</h3>
+                    <p class="product-features-3">Combat gaming mode | Mode Sync LEDs</p>
+                    
+                    <div class="color-options-3">
+                        <span class="color-dot-3 black active"></span>
+                        <span class="color-dot-3 yellow"></span>
+                    </div>
+
+                    <p class="product-price-3">
+                        <span class="current-price-3">₹1,299</span>
+                        <span class="original-price-3">₹3,499</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="product-card-3">
+                <div class="card-header-3">
+                    <span class="badge-3 best-seller-3">Best Seller</span>
+                    <span class="rating-3">5.0 ★</span>
+                </div>
+                <div class="image-container-3 dark-bg">
+                    <img src="https://cdn.shopify.com/s/files/1/0548/8849/7221/files/Astra_Neo.png?v=1754392290" alt="Astra Neo TWS" class="product-img-3">
+                </div>
+                <div class="product-details-3">
+                    <h3 class="product-name-3">Astra Neo</h3>
+                    <p class="product-features-3">Combat gaming mode | Latest BT Chip v5.4</p>
+                    <div class="color-options-3">
+                        <span class="color-dot-3 black active"></span>
+                    </div>
+                    <p class="product-price-3">
+                        <span class="current-price-3">₹1,099</span>
+                        <span class="original-price-3">₹3,499</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="product-card-3">
+                <div class="card-header-3">
+                    <span class="badge-3 best-seller-3">Best Seller</span>
+                    <span class="rating-3">4.7 ★</span>
+                </div>
+                <div class="image-container-3 light-bg">
+                    <img src="https://cdn.shopify.com/s/files/1/0548/8849/7221/files/z40_165c9e05-a586-4b76-b063-ddaa3658b5b3.jpg?v=1753685114" alt="Z40 TWS" class="product-img-3">
+                </div>
+                <div class="product-details-3">
+                    <h3 class="product-name-3">Z40</h3>
+                    <p class="product-features-3">60 Hrs Playtime | Zen Mic</p>
+                    <div class="color-options-3">
+                        <span class="color-dot-3 brown"></span>
+                        <span class="color-dot-3 dark-red"></span>
+                        <span class="color-dot-3 more-colors">+1</span>
+                    </div>
+                    <p class="product-price-3">
+                        <span class="current-price-3">₹999</span>
+                        <span class="original-price-3">₹4,999</span>
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    
+
+
+
+
+
+
+
+
+
+    
+</body>
+<script>
+  let track = document.querySelector(".slider-track");
+
+// Duplicate cards → infinite loop
+track.innerHTML += track.innerHTML;
+</script>
+</html>
